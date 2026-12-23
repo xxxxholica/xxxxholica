@@ -13,33 +13,26 @@ Web×IoT メイカーズチャレンジ PLUS in 鳥取
 
 ## 公開作品
 
-**[shop-of-many-orders](https://github.com/xxxxholica/shop-of-many-orders)** — TypeScriptとGeminiによる購入画面の手直し開発スタジオ
+**[lacquer](https://github.com/xxxxholica/lacquer)** — Next.jsとiTunes APIによる音の系譜をCDに刻む音楽アプリ
 
-- 題材: ダークパターンを含む通販画面で売り手と顧客の両立を探る設計練習
-- 操作: 赤ペンの手描き囲みと対話で対象部品を指定する差分パッチ改修
-- 判定: 視力や指のずれなど制約の異なる顧客9人の操作シミュレーション
-- 計測: 発言本文を残さず質問や手戻りの傾向だけを振り返るテレメトリ
-- 記事: [コードを書かずに学ぶ設計判断と言語化の壁](https://zenn.dev/xxxxholica/articles/darkpattern-design-studio)
+- 狙い: 曲との出会いや影響の道すじを1枚12曲・最大3枚組のCDに編む音楽ポートレート
+- 体験: 非交差の系譜マップ上で1曲ずつ試聴し、3項目穴埋めNOTEで文脈を残せる
+- 設計: 原本JSON埋め込みPNGカードと、外部依存ゼロのNode+SQLite短縮URLサーバー
 
-**[8hour](https://github.com/xxxxholica/8hour)** — TypeScriptとCanvas APIによる8時間限定の裏紙アプリ
+**[shop-of-many-orders](https://github.com/xxxxholica/shop-of-many-orders)** — Agent PlatformとCloud Runによる購入画面の手直し開発スタジオ
 
-- 用途: 思考の種を書き捨てる個人用の一時メモ
-- 仕組み: 描き始めから8時間でロック、全消去で時間が巻き戻るタイマー
-- 入力: ペン・マーカーの手描きとリスト記法対応の行テキスト
-- 記事: [足せば劣化版、削れば伝わらないメモアプリの設計](https://zenn.dev/xxxxholica/articles/8hour-ephemeral-memo-design)
+- 狙い: ダークパターンを含む通販画面で、売り手と顧客の両立を探るUI設計練習
+- 体験: 赤ペンの手描き囲みと対話で対象部品を指定し、コードを書かずに画面を改修できる
+- 設計: 制約の異なる顧客9人の操作シミュレーションと、発言本文を残さないテレメトリ計測
 
-**[gamecenter](https://github.com/xxxxholica/gamecenter)** — TypeScriptとThree.jsによる自作ブラウザアーケードゲーム集
+**[8hour](https://github.com/xxxxholica/8hour)** — Canvas APIとMarkedによる8時間限定の裏紙アプリ
 
-- 実績: 学祭展示3日間で延べ723回起動
-- 担当: 全体設計・システム基盤・ゲーム開発
-- 操作: レバーとボタンのみで回遊・自動復帰できる筐体向け共通UI
-- 計測: 死因・死亡座標・軽量リプレイを記録するテレメトリ基盤
-- 記事: [テレメトリ駆動で開始直後の離脱を減らすゲーム設計](https://zenn.dev/xxxxholica/articles/gamecenter-telemetry-gamedev)
+- 狙い: 仕様にもタスクにもなっていない思考の種を、迷わず書き捨てる個人用の一時メモ
+- 体験: 描き始めから8時間で紙がロックされ、全消去するとタイマーが巻き戻る
+- 設計: ペン・マーカーの手描きとリスト記法対応の行テキストをブラウザローカルのみで完結
 
-**[kikimimi](https://github.com/xxxxholica/kikimimi)** — Google Cloud TTSとDiscord APIを用いた読み上げボット
+**[gamecenter](https://github.com/xxxxholica/gamecenter)** — Three.jsとWebSocketによる展示用ブラウザアーケードゲーム集
 
-- 運用開始: 2025年3月
-- 規模: 利用者約20人
-- 接続: ボイスチャンネルの入退室に連動した自動接続・切断
-- 再生: 読み上げと音楽再生の同時利用
-- 安全策: 無料利用枠を超えない自動停止ガード
+- 狙い: 学祭展示で思わずリトライしたくなる体験を目指したミニゲーム集（3日間で延べ723回起動）
+- 体験: レバーとボタンだけで回遊から自動復帰まで完結する、筐体向けの共通UI
+- 設計: 死因・死亡座標・軽量リプレイを記録するテレメトリ基盤と全体設計を担当
