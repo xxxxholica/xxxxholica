@@ -13,7 +13,7 @@ Web×IoT メイカーズチャレンジ PLUS in 鳥取
 
 ## 公開作品
 
-**[lacquer](https://github.com/xxxxholica/lacquer)** — Next.jsとiTunes APIによる音の系譜をCDに刻む音楽アプリ
+**[lacquer](https://github.com/xxxxholica/lacquer)** — Next.jsとiTunes APIによる音楽の系譜を手渡すためのディスク
 
 - 狙い: 曲との出会いや影響の道すじを1枚12曲・最大3枚組のCDに編む音楽ポートレート
 - 体験: 非交差の系譜マップ上で1曲ずつ試聴し、3項目穴埋めNOTEで文脈を残せる
@@ -25,7 +25,7 @@ Web×IoT メイカーズチャレンジ PLUS in 鳥取
 - 体験: 赤ペンの手描き囲みと対話で対象部品を指定し、コードを書かずに画面を改修できる
 - 設計: 制約の異なる顧客9人の操作シミュレーションと、発言本文を残さないテレメトリ計測
 
-**[gamecenter](https://github.com/xxxxholica/gamecenter)** — Three.jsとWebSocketによる展示用ブラウザアーケードゲーム集
+**[gamecenter](https://github.com/xxxxholica/gamecenter)** — Three.jsとWebSocketによる思わずリトライしたくなるミニゲーム集
 
 - 狙い: 学祭展示で思わずリトライしたくなる体験を目指したミニゲーム集（3日間で延べ723回起動）
 - 体験: レバーとボタンだけで回遊から自動復帰まで完結する、筐体向けの共通UI
